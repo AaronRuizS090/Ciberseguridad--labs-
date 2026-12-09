@@ -16,6 +16,7 @@ PC-Ana ───┐
 PC-Luis ──┼── SW-PRINCIPAL
 PC-Sofia ─┘
 <img width="1920" height="997" alt="Captura de pantalla 2026-12-08 184151" src="https://github.com/user-attachments/assets/54f6fe96-ae2b-4ab2-910b-10aba0ded829" />
+<img width="1920" height="991" alt="image" src="https://github.com/user-attachments/assets/d6d6e2ba-89f7-4c1b-a3c6-59012f6e81e0" />
 
 
 1 switch Cisco 2960
