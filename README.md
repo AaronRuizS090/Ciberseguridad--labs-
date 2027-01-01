@@ -58,3 +58,4 @@ El broadcast llega a todos los puertos pero solo responde si es la misma ip
 # Herramientas
 Cisco Packet Tracer
 Comandos usados: ping, ipconfig /all, show mac address-table, clear mac address-table dynamic, hostname
+Cisco Packet Tracer 9.0.0 (build 9.0.0.810)
