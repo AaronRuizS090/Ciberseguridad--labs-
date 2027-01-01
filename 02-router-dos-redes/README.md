@@ -59,3 +59,4 @@ Pings y tracert
 Herramientas
 Cisco Packet Tracer
 Comandos usados: ping, tracert, show ip interface brief, show ip route, hostname, write memory
+ Cisco Packet Tracer 9.0.0 (build 9.0.0.810)
